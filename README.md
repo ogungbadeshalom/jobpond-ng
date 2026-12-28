@@ -1,3 +1,9 @@
+> **JobPond NG — Nigerian edition.** Strictly Nigerian vacancies: live adapters for
+> MyJobMag, OgaJob, HotNigerianJobs and Jobberman (Lagos/Abuja/Ibadan/PH), with a
+> `gateNigeria()` filter that drops non-Nigeria rows and scam signals before they
+> enter the pool. API on :3121 — `/pool/stats`, `/pool/fresh`, `/pool/search`
+> (keyword + semantic bge-m3), `/pool/mark`, `/dash`.
+
 # JobPond — a self-hostable job-intelligence service
 
 One free source of truth for your job hunt: a pool of fresh jobs that keeps
